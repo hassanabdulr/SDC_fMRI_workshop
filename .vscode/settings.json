@@ -1,9 +1,3 @@
 {
-  "jupyter.kernels.filter": [
-    {
-      "include": [
-        "neuro-class"
-      ]
-    }
-  ]
+  "jupyter.kernels.filter": [{ "include": ["neuro-class", "Python (neuro-class)"] }]
 }

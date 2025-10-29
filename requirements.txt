@@ -6,4 +6,5 @@ pandas>=2.2
 matplotlib>=3.8
 scikit-learn>=1.4
 nibabel>=5.2
-nilearn>=0.10
+nilearn==0.7.0
+pybids==0.11.1

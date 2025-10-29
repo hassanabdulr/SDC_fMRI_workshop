@@ -1,10 +1,8 @@
 {
-  "name": "Python 3.11 + Jupyter (nilearn)",
+  "name": "Python 3.11 + Jupyter",
   "image": "mcr.microsoft.com/devcontainers/python:3.11",
-  "features": {
-    "ghcr.io/devcontainers-contrib/features/uv:2": {}
-  },
-  "postCreateCommand": "uv pip install -r requirements.txt && python -m ipykernel install --user --name=neuro-class && bash data/fetch_data.sh",
+  "postCreateCommand": "python -m pip install --upgrade pip && pip install -r requirements.txt && python -m ipykernel install --user --name=neuro-class --display-name 'Python (neuro-class)'",
+  "postStartCommand": "python -m ipykernel install --user --name=neuro-class --display-name 'Python (neuro-class)' || true",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -19,13 +17,7 @@
       }
     }
   },
-  "forwardPorts": [
-    8888
-  ],
-  "portsAttributes": {
-    "8888": {
-      "label": "Jupyter"
-    }
-  },
+  "forwardPorts": [8888],
+  "portsAttributes": { "8888": { "label": "Jupyter" } },
   "remoteUser": "vscode"
 }
